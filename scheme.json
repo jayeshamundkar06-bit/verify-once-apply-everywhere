@@ -1,0 +1,12 @@
+{
+  "id": "SAMPLE-SCH-01",
+  "name": "Sample State Merit-cum-Income Scholarship (SAMPLE RULES - replace with a real scheme)",
+  "required_docs": ["aadhaar", "income_certificate", "marksheet", "domicile_certificate"],
+  "rules": [
+    { "id": "age", "label": "Age between 17 and 25", "field": "age", "min": 17, "max": 25 },
+    { "id": "income", "label": "Family income at most Rs 8,00,000 a year", "field": "annual_income", "max": 800000 },
+    { "id": "marks", "label": "Last exam at least 60%", "field": "marks_percent", "min": 60 },
+    { "id": "domicile", "label": "Maharashtra domicile", "field": "state", "equals": "Maharashtra" },
+    { "id": "cert_fresh", "label": "Income certificate issued within last 12 months", "field": "income_cert_age_months", "max": 12 }
+  ]
+}

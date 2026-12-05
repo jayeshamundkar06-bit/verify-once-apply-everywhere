@@ -1,0 +1,71 @@
+{
+ "case-001": {
+  "aadhaar": {
+   "detected_type": "aadhaar",
+   "name": "Neha More",
+   "dob": "2003-05-04"
+  },
+  "domicile_certificate": {
+   "detected_type": "domicile_certificate",
+   "name": "Neha More",
+   "state": "Maharashtra"
+  },
+  "income_certificate": {
+   "detected_type": "income_certificate",
+   "name": "Neha More",
+   "annual_income": 255000,
+   "issue_date": "2026-05-21"
+  },
+  "marksheet": {
+   "detected_type": "marksheet",
+   "name": "Neha More",
+   "percent": 71
+  }
+ },
+ "case-005": {
+  "aadhaar": {
+   "detected_type": "aadhaar",
+   "name": "Karan Patil",
+   "dob": "2007-03-13"
+  },
+  "domicile_certificate": {
+   "detected_type": "domicile_certificate",
+   "name": "Karan Patil",
+   "state": "Maharashtra"
+  },
+  "income_certificate": {
+   "detected_type": "income_certificate",
+   "name": "Karan Patil",
+   "annual_income": 443000,
+   "issue_date": "2026-02-21"
+  },
+  "marksheet": {
+   "detected_type": "marksheet",
+   "name": "Karan Patil",
+   "percent": 72
+  }
+ },
+ "case-009": {
+  "aadhaar": {
+   "detected_type": "aadhaar",
+   "name": "Aman More",
+   "dob": "2002-10-10"
+  },
+  "domicile_certificate": {
+   "detected_type": "domicile_certificate",
+   "name": "Aman More",
+   "state": "Maharashtra"
+  },
+  "income_certificate": {
+   "detected_type": "income_certificate",
+   "name": "Aman More",
+   "annual_income": 216000,
+   "issue_date": "2026-10-21"
+  },
+  "marksheet": {
+   "detected_type": "marksheet",
+   "name": "More Aman",
+   "percent": 74
+  }
+ }
+}

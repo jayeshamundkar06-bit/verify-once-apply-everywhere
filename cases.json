@@ -1,0 +1,1409 @@
+[
+ {
+  "id": "case-001",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Neha More",
+    "dob": "2003-05-04"
+   },
+   "income_certificate": {
+    "name": "Neha More",
+    "annual_income": 255000,
+    "issue_date": "2026-05-21"
+   },
+   "marksheet": {
+    "name": "Neha More",
+    "percent": 71
+   },
+   "domicile_certificate": {
+    "name": "Neha More",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-002",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Neha Gaikwad",
+    "dob": "2005-09-07"
+   },
+   "income_certificate": {
+    "name": "Neha Gaikwad",
+    "annual_income": 680000,
+    "issue_date": "2026-03-21"
+   },
+   "marksheet": {
+    "name": "Neha Gaikwad",
+    "percent": 72
+   },
+   "domicile_certificate": {
+    "name": "Neha Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-003",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Kulkarni",
+    "dob": "2004-05-21"
+   },
+   "income_certificate": {
+    "name": "Aditi Kulkarni",
+    "annual_income": 152000,
+    "issue_date": "2026-06-21"
+   },
+   "marksheet": {
+    "name": "Aditi Kulkarni",
+    "percent": 90
+   },
+   "domicile_certificate": {
+    "name": "Aditi Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-004",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Rohan Kulkarni",
+    "dob": "2008-09-01"
+   },
+   "income_certificate": {
+    "name": "Rohan Kulkarni",
+    "annual_income": 187000,
+    "issue_date": "2026-09-21"
+   },
+   "marksheet": {
+    "name": "Rohan Kulkarni",
+    "percent": 88
+   },
+   "domicile_certificate": {
+    "name": "Rohan Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-005",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Karan Patil",
+    "dob": "2007-03-13"
+   },
+   "income_certificate": {
+    "name": "Karan Patil",
+    "annual_income": 443000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Karan Patil",
+    "percent": 72
+   },
+   "domicile_certificate": {
+    "name": "Karan Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-006",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Patil",
+    "dob": "2008-06-07"
+   },
+   "income_certificate": {
+    "name": "Priya Patil",
+    "annual_income": 508000,
+    "issue_date": "2026-08-21"
+   },
+   "marksheet": {
+    "name": "Priya Patil",
+    "percent": 83
+   },
+   "domicile_certificate": {
+    "name": "Priya Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-007",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Sneha Shinde",
+    "dob": "2003-03-08"
+   },
+   "income_certificate": {
+    "name": "Sneha Shinde",
+    "annual_income": 455000,
+    "issue_date": "2026-08-21"
+   },
+   "marksheet": {
+    "name": "Sneha Shinde",
+    "percent": 71
+   },
+   "domicile_certificate": {
+    "name": "Sneha Shinde",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-008",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Sneha Patil",
+    "dob": "2004-04-30"
+   },
+   "income_certificate": {
+    "name": "Sneha Patil",
+    "annual_income": 566000,
+    "issue_date": "2026-01-21"
+   },
+   "marksheet": {
+    "name": "Sneha Patil",
+    "percent": 64
+   },
+   "domicile_certificate": {
+    "name": "Sneha Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-009",
+  "scenario": "reordered_name",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aman More",
+    "dob": "2002-10-10"
+   },
+   "income_certificate": {
+    "name": "Aman More",
+    "annual_income": 216000,
+    "issue_date": "2026-10-21"
+   },
+   "marksheet": {
+    "name": "More Aman",
+    "percent": 74
+   },
+   "domicile_certificate": {
+    "name": "Aman More",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-010",
+  "scenario": "reordered_name",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Kulkarni",
+    "dob": "2002-10-28"
+   },
+   "income_certificate": {
+    "name": "Priya Kulkarni",
+    "annual_income": 582000,
+    "issue_date": "2026-01-21"
+   },
+   "marksheet": {
+    "name": "Kulkarni Priya",
+    "percent": 71
+   },
+   "domicile_certificate": {
+    "name": "Priya Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-011",
+  "scenario": "reordered_name",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram Deshmukh",
+    "dob": "2005-03-19"
+   },
+   "income_certificate": {
+    "name": "Vikram Deshmukh",
+    "annual_income": 222000,
+    "issue_date": "2026-01-21"
+   },
+   "marksheet": {
+    "name": "Deshmukh Vikram",
+    "percent": 81
+   },
+   "domicile_certificate": {
+    "name": "Vikram Deshmukh",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-012",
+  "scenario": "over_income",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aman More",
+    "dob": "2004-08-11"
+   },
+   "income_certificate": {
+    "name": "Aman More",
+    "annual_income": 1042000,
+    "issue_date": "2026-07-21"
+   },
+   "marksheet": {
+    "name": "Aman More",
+    "percent": 86
+   },
+   "domicile_certificate": {
+    "name": "Aman More",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-013",
+  "scenario": "over_income",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Gaikwad",
+    "dob": "2004-01-27"
+   },
+   "income_certificate": {
+    "name": "Priya Gaikwad",
+    "annual_income": 1042000,
+    "issue_date": "2026-06-21"
+   },
+   "marksheet": {
+    "name": "Priya Gaikwad",
+    "percent": 80
+   },
+   "domicile_certificate": {
+    "name": "Priya Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-014",
+  "scenario": "over_income",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Jadhav",
+    "dob": "2006-03-30"
+   },
+   "income_certificate": {
+    "name": "Aditi Jadhav",
+    "annual_income": 1385000,
+    "issue_date": "2026-10-21"
+   },
+   "marksheet": {
+    "name": "Aditi Jadhav",
+    "percent": 78
+   },
+   "domicile_certificate": {
+    "name": "Aditi Jadhav",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-015",
+  "scenario": "low_marks",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Pawar",
+    "dob": "2007-04-22"
+   },
+   "income_certificate": {
+    "name": "Aditi Pawar",
+    "annual_income": 570000,
+    "issue_date": "2026-08-21"
+   },
+   "marksheet": {
+    "name": "Aditi Pawar",
+    "percent": 38
+   },
+   "domicile_certificate": {
+    "name": "Aditi Pawar",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-016",
+  "scenario": "low_marks",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Neha Shinde",
+    "dob": "2007-05-16"
+   },
+   "income_certificate": {
+    "name": "Neha Shinde",
+    "annual_income": 683000,
+    "issue_date": "2026-07-21"
+   },
+   "marksheet": {
+    "name": "Neha Shinde",
+    "percent": 44
+   },
+   "domicile_certificate": {
+    "name": "Neha Shinde",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-017",
+  "scenario": "low_marks",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Gaikwad",
+    "dob": "2006-11-18"
+   },
+   "income_certificate": {
+    "name": "Aditi Gaikwad",
+    "annual_income": 593000,
+    "issue_date": "2026-04-21"
+   },
+   "marksheet": {
+    "name": "Aditi Gaikwad",
+    "percent": 56
+   },
+   "domicile_certificate": {
+    "name": "Aditi Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-018",
+  "scenario": "wrong_state",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Sneha Kulkarni",
+    "dob": "2005-09-26"
+   },
+   "income_certificate": {
+    "name": "Sneha Kulkarni",
+    "annual_income": 178000,
+    "issue_date": "2026-03-21"
+   },
+   "marksheet": {
+    "name": "Sneha Kulkarni",
+    "percent": 86
+   },
+   "domicile_certificate": {
+    "name": "Sneha Kulkarni",
+    "state": "Gujarat"
+   }
+  }
+ },
+ {
+  "id": "case-019",
+  "scenario": "wrong_state",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Sneha Shinde",
+    "dob": "2008-09-15"
+   },
+   "income_certificate": {
+    "name": "Sneha Shinde",
+    "annual_income": 747000,
+    "issue_date": "2026-05-21"
+   },
+   "marksheet": {
+    "name": "Sneha Shinde",
+    "percent": 95
+   },
+   "domicile_certificate": {
+    "name": "Sneha Shinde",
+    "state": "Gujarat"
+   }
+  }
+ },
+ {
+  "id": "case-020",
+  "scenario": "stale_cert",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Kulkarni",
+    "dob": "2006-07-25"
+   },
+   "income_certificate": {
+    "name": "Aditi Kulkarni",
+    "annual_income": 411000,
+    "issue_date": "2025-03-21"
+   },
+   "marksheet": {
+    "name": "Aditi Kulkarni",
+    "percent": 85
+   },
+   "domicile_certificate": {
+    "name": "Aditi Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-021",
+  "scenario": "stale_cert",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Omkar Pawar",
+    "dob": "2006-06-25"
+   },
+   "income_certificate": {
+    "name": "Omkar Pawar",
+    "annual_income": 517000,
+    "issue_date": "2025-05-21"
+   },
+   "marksheet": {
+    "name": "Omkar Pawar",
+    "percent": 82
+   },
+   "domicile_certificate": {
+    "name": "Omkar Pawar",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-022",
+  "scenario": "too_young",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Omkar Shinde",
+    "dob": "2012-11-21"
+   },
+   "income_certificate": {
+    "name": "Omkar Shinde",
+    "annual_income": 282000,
+    "issue_date": "2026-09-21"
+   },
+   "marksheet": {
+    "name": "Omkar Shinde",
+    "percent": 85
+   },
+   "domicile_certificate": {
+    "name": "Omkar Shinde",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-023",
+  "scenario": "too_young",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Shinde",
+    "dob": "2010-11-21"
+   },
+   "income_certificate": {
+    "name": "Aditi Shinde",
+    "annual_income": 274000,
+    "issue_date": "2026-06-21"
+   },
+   "marksheet": {
+    "name": "Aditi Shinde",
+    "percent": 74
+   },
+   "domicile_certificate": {
+    "name": "Aditi Shinde",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-024",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aman Gaikwad",
+    "dob": "2005-10-05"
+   },
+   "income_certificate": {
+    "name": "Aman Gaikwad",
+    "annual_income": 671000,
+    "issue_date": "2026-05-21"
+   },
+   "marksheet": {
+    "name": "Aman Gaikwad",
+    "percent": 90
+   }
+  }
+ },
+ {
+  "id": "case-025",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Deshmukh",
+    "dob": "2004-03-23"
+   },
+   "income_certificate": {
+    "name": "Priya Deshmukh",
+    "annual_income": 275000,
+    "issue_date": "2026-07-21"
+   },
+   "marksheet": {
+    "name": "Priya Deshmukh",
+    "percent": 80
+   }
+  }
+ },
+ {
+  "id": "case-026",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Gaikwad",
+    "dob": "2003-04-11"
+   },
+   "income_certificate": {
+    "name": "Priya Gaikwad",
+    "annual_income": 182000,
+    "issue_date": "2026-10-21"
+   },
+   "domicile_certificate": {
+    "name": "Priya Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-027",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Neha Gaikwad",
+    "dob": "2002-03-21"
+   },
+   "income_certificate": {
+    "name": "Neha Gaikwad",
+    "annual_income": 529000,
+    "issue_date": "2026-02-21"
+   },
+   "domicile_certificate": {
+    "name": "Neha Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-028",
+  "scenario": "name_mismatch",
+  "expected": "NEEDS_REVIEW",
+  "docs": {
+   "aadhaar": {
+    "name": "Omkar More",
+    "dob": "2002-04-30"
+   },
+   "income_certificate": {
+    "name": "Omkar More",
+    "annual_income": 359000,
+    "issue_date": "2026-01-21"
+   },
+   "marksheet": {
+    "name": "Sneha More",
+    "percent": 83
+   },
+   "domicile_certificate": {
+    "name": "Omkar More",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-029",
+  "scenario": "name_mismatch",
+  "expected": "NEEDS_REVIEW",
+  "docs": {
+   "aadhaar": {
+    "name": "Pooja Deshmukh",
+    "dob": "2006-11-15"
+   },
+   "income_certificate": {
+    "name": "Pooja Deshmukh",
+    "annual_income": 201000,
+    "issue_date": "2026-04-21"
+   },
+   "marksheet": {
+    "name": "Aman Deshmukh",
+    "percent": 86
+   },
+   "domicile_certificate": {
+    "name": "Pooja Deshmukh",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-030",
+  "scenario": "name_mismatch",
+  "expected": "NEEDS_REVIEW",
+  "docs": {
+   "aadhaar": {
+    "name": "Pooja More",
+    "dob": "2004-10-08"
+   },
+   "income_certificate": {
+    "name": "Pooja More",
+    "annual_income": 314000,
+    "issue_date": "2026-09-21"
+   },
+   "marksheet": {
+    "name": "Sneha More",
+    "percent": 63
+   },
+   "domicile_certificate": {
+    "name": "Pooja More",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-031",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Kulkarni",
+    "dob": "2003-03-27"
+   },
+   "income_certificate": {
+    "name": "Priya Kulkarni",
+    "annual_income": 621000,
+    "issue_date": "2026-09-21"
+   },
+   "marksheet": {
+    "name": "Priya Kulkarni",
+    "percent": 84
+   },
+   "domicile_certificate": {
+    "name": "Priya Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-032",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Karan More",
+    "dob": "2005-07-06"
+   },
+   "income_certificate": {
+    "name": "Karan More",
+    "annual_income": 405000,
+    "issue_date": "2026-07-21"
+   },
+   "marksheet": {
+    "name": "Karan More",
+    "percent": 72
+   },
+   "domicile_certificate": {
+    "name": "Karan More",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-033",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Kulkarni",
+    "dob": "2007-06-14"
+   },
+   "income_certificate": {
+    "name": "Aditi Kulkarni",
+    "annual_income": 479000,
+    "issue_date": "2026-04-21"
+   },
+   "marksheet": {
+    "name": "Aditi Kulkarni",
+    "percent": 76
+   },
+   "domicile_certificate": {
+    "name": "Aditi Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-034",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Patil",
+    "dob": "2007-02-11"
+   },
+   "income_certificate": {
+    "name": "Aditi Patil",
+    "annual_income": 191000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Aditi Patil",
+    "percent": 76
+   },
+   "domicile_certificate": {
+    "name": "Aditi Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-035",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Karan Patil",
+    "dob": "2003-11-03"
+   },
+   "income_certificate": {
+    "name": "Karan Patil",
+    "annual_income": 372000,
+    "issue_date": "2026-08-21"
+   },
+   "marksheet": {
+    "name": "Karan Patil",
+    "percent": 85
+   },
+   "domicile_certificate": {
+    "name": "Karan Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-036",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Karan Patil",
+    "dob": "2002-04-09"
+   },
+   "income_certificate": {
+    "name": "Karan Patil",
+    "annual_income": 547000,
+    "issue_date": "2026-03-21"
+   },
+   "marksheet": {
+    "name": "Karan Patil",
+    "percent": 80
+   },
+   "domicile_certificate": {
+    "name": "Karan Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-037",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Pooja Kulkarni",
+    "dob": "2007-10-28"
+   },
+   "income_certificate": {
+    "name": "Pooja Kulkarni",
+    "annual_income": 207000,
+    "issue_date": "2026-10-21"
+   },
+   "marksheet": {
+    "name": "Pooja Kulkarni",
+    "percent": 70
+   },
+   "domicile_certificate": {
+    "name": "Pooja Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-038",
+  "scenario": "eligible",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Neha Jadhav",
+    "dob": "2005-02-01"
+   },
+   "income_certificate": {
+    "name": "Neha Jadhav",
+    "annual_income": 163000,
+    "issue_date": "2026-07-21"
+   },
+   "marksheet": {
+    "name": "Neha Jadhav",
+    "percent": 73
+   },
+   "domicile_certificate": {
+    "name": "Neha Jadhav",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-039",
+  "scenario": "reordered_name",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Sneha Gaikwad",
+    "dob": "2005-09-20"
+   },
+   "income_certificate": {
+    "name": "Sneha Gaikwad",
+    "annual_income": 717000,
+    "issue_date": "2026-01-21"
+   },
+   "marksheet": {
+    "name": "Gaikwad Sneha",
+    "percent": 71
+   },
+   "domicile_certificate": {
+    "name": "Sneha Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-040",
+  "scenario": "reordered_name",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Karan Gaikwad",
+    "dob": "2002-04-29"
+   },
+   "income_certificate": {
+    "name": "Karan Gaikwad",
+    "annual_income": 491000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Gaikwad Karan",
+    "percent": 72
+   },
+   "domicile_certificate": {
+    "name": "Karan Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-041",
+  "scenario": "reordered_name",
+  "expected": "ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Gaikwad",
+    "dob": "2005-04-28"
+   },
+   "income_certificate": {
+    "name": "Priya Gaikwad",
+    "annual_income": 483000,
+    "issue_date": "2026-05-21"
+   },
+   "marksheet": {
+    "name": "Gaikwad Priya",
+    "percent": 94
+   },
+   "domicile_certificate": {
+    "name": "Priya Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-042",
+  "scenario": "over_income",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aman Gaikwad",
+    "dob": "2006-05-15"
+   },
+   "income_certificate": {
+    "name": "Aman Gaikwad",
+    "annual_income": 1421000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Aman Gaikwad",
+    "percent": 75
+   },
+   "domicile_certificate": {
+    "name": "Aman Gaikwad",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-043",
+  "scenario": "over_income",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Omkar Pawar",
+    "dob": "2006-08-11"
+   },
+   "income_certificate": {
+    "name": "Omkar Pawar",
+    "annual_income": 1414000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Omkar Pawar",
+    "percent": 83
+   },
+   "domicile_certificate": {
+    "name": "Omkar Pawar",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-044",
+  "scenario": "over_income",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Neha Deshmukh",
+    "dob": "2006-02-05"
+   },
+   "income_certificate": {
+    "name": "Neha Deshmukh",
+    "annual_income": 1352000,
+    "issue_date": "2026-08-21"
+   },
+   "marksheet": {
+    "name": "Neha Deshmukh",
+    "percent": 83
+   },
+   "domicile_certificate": {
+    "name": "Neha Deshmukh",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-045",
+  "scenario": "low_marks",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram Jadhav",
+    "dob": "2007-03-11"
+   },
+   "income_certificate": {
+    "name": "Vikram Jadhav",
+    "annual_income": 692000,
+    "issue_date": "2026-05-21"
+   },
+   "marksheet": {
+    "name": "Vikram Jadhav",
+    "percent": 36
+   },
+   "domicile_certificate": {
+    "name": "Vikram Jadhav",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-046",
+  "scenario": "low_marks",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Pawar",
+    "dob": "2004-07-17"
+   },
+   "income_certificate": {
+    "name": "Priya Pawar",
+    "annual_income": 416000,
+    "issue_date": "2026-04-21"
+   },
+   "marksheet": {
+    "name": "Priya Pawar",
+    "percent": 47
+   },
+   "domicile_certificate": {
+    "name": "Priya Pawar",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-047",
+  "scenario": "low_marks",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Rohan Deshmukh",
+    "dob": "2008-10-15"
+   },
+   "income_certificate": {
+    "name": "Rohan Deshmukh",
+    "annual_income": 375000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Rohan Deshmukh",
+    "percent": 51
+   },
+   "domicile_certificate": {
+    "name": "Rohan Deshmukh",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-048",
+  "scenario": "wrong_state",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Rohan Patil",
+    "dob": "2007-04-24"
+   },
+   "income_certificate": {
+    "name": "Rohan Patil",
+    "annual_income": 312000,
+    "issue_date": "2026-02-21"
+   },
+   "marksheet": {
+    "name": "Rohan Patil",
+    "percent": 83
+   },
+   "domicile_certificate": {
+    "name": "Rohan Patil",
+    "state": "Goa"
+   }
+  }
+ },
+ {
+  "id": "case-049",
+  "scenario": "wrong_state",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Pooja Shinde",
+    "dob": "2008-05-16"
+   },
+   "income_certificate": {
+    "name": "Pooja Shinde",
+    "annual_income": 294000,
+    "issue_date": "2026-06-21"
+   },
+   "marksheet": {
+    "name": "Pooja Shinde",
+    "percent": 71
+   },
+   "domicile_certificate": {
+    "name": "Pooja Shinde",
+    "state": "Gujarat"
+   }
+  }
+ },
+ {
+  "id": "case-050",
+  "scenario": "stale_cert",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram Kulkarni",
+    "dob": "2005-05-27"
+   },
+   "income_certificate": {
+    "name": "Vikram Kulkarni",
+    "annual_income": 215000,
+    "issue_date": "2024-06-21"
+   },
+   "marksheet": {
+    "name": "Vikram Kulkarni",
+    "percent": 85
+   },
+   "domicile_certificate": {
+    "name": "Vikram Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-051",
+  "scenario": "stale_cert",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Aditi Patil",
+    "dob": "2008-08-10"
+   },
+   "income_certificate": {
+    "name": "Aditi Patil",
+    "annual_income": 294000,
+    "issue_date": "2024-12-21"
+   },
+   "marksheet": {
+    "name": "Aditi Patil",
+    "percent": 95
+   },
+   "domicile_certificate": {
+    "name": "Aditi Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-052",
+  "scenario": "too_young",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Pooja Shinde",
+    "dob": "2012-11-21"
+   },
+   "income_certificate": {
+    "name": "Pooja Shinde",
+    "annual_income": 591000,
+    "issue_date": "2026-03-21"
+   },
+   "marksheet": {
+    "name": "Pooja Shinde",
+    "percent": 74
+   },
+   "domicile_certificate": {
+    "name": "Pooja Shinde",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-053",
+  "scenario": "too_young",
+  "expected": "NOT_ELIGIBLE",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram Kulkarni",
+    "dob": "2010-11-21"
+   },
+   "income_certificate": {
+    "name": "Vikram Kulkarni",
+    "annual_income": 614000,
+    "issue_date": "2026-06-21"
+   },
+   "marksheet": {
+    "name": "Vikram Kulkarni",
+    "percent": 91
+   },
+   "domicile_certificate": {
+    "name": "Vikram Kulkarni",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-054",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Pawar",
+    "dob": "2007-10-08"
+   },
+   "income_certificate": {
+    "name": "Priya Pawar",
+    "annual_income": 481000,
+    "issue_date": "2026-04-21"
+   },
+   "marksheet": {
+    "name": "Priya Pawar",
+    "percent": 69
+   }
+  }
+ },
+ {
+  "id": "case-055",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Sneha Deshmukh",
+    "dob": "2004-05-24"
+   },
+   "income_certificate": {
+    "name": "Sneha Deshmukh",
+    "annual_income": 483000,
+    "issue_date": "2026-08-21"
+   },
+   "domicile_certificate": {
+    "name": "Sneha Deshmukh",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-056",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram Patil",
+    "dob": "2002-05-30"
+   },
+   "income_certificate": {
+    "name": "Vikram Patil",
+    "annual_income": 320000,
+    "issue_date": "2026-10-21"
+   },
+   "marksheet": {
+    "name": "Vikram Patil",
+    "percent": 73
+   }
+  }
+ },
+ {
+  "id": "case-057",
+  "scenario": "missing_doc",
+  "expected": "INCOMPLETE",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram Shinde",
+    "dob": "2002-07-07"
+   },
+   "marksheet": {
+    "name": "Vikram Shinde",
+    "percent": 79
+   },
+   "domicile_certificate": {
+    "name": "Vikram Shinde",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-058",
+  "scenario": "name_mismatch",
+  "expected": "NEEDS_REVIEW",
+  "docs": {
+   "aadhaar": {
+    "name": "Pooja Patil",
+    "dob": "2008-01-27"
+   },
+   "income_certificate": {
+    "name": "Pooja Patil",
+    "annual_income": 277000,
+    "issue_date": "2026-06-21"
+   },
+   "marksheet": {
+    "name": "Karan Patil",
+    "percent": 79
+   },
+   "domicile_certificate": {
+    "name": "Pooja Patil",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-059",
+  "scenario": "name_mismatch",
+  "expected": "NEEDS_REVIEW",
+  "docs": {
+   "aadhaar": {
+    "name": "Priya Jadhav",
+    "dob": "2007-01-31"
+   },
+   "income_certificate": {
+    "name": "Priya Jadhav",
+    "annual_income": 648000,
+    "issue_date": "2026-07-21"
+   },
+   "marksheet": {
+    "name": "Karan Jadhav",
+    "percent": 68
+   },
+   "domicile_certificate": {
+    "name": "Priya Jadhav",
+    "state": "Maharashtra"
+   }
+  }
+ },
+ {
+  "id": "case-060",
+  "scenario": "name_mismatch",
+  "expected": "NEEDS_REVIEW",
+  "docs": {
+   "aadhaar": {
+    "name": "Vikram More",
+    "dob": "2005-09-06"
+   },
+   "income_certificate": {
+    "name": "Vikram More",
+    "annual_income": 450000,
+    "issue_date": "2026-10-21"
+   },
+   "marksheet": {
+    "name": "Omkar More",
+    "percent": 91
+   },
+   "domicile_certificate": {
+    "name": "Vikram More",
+    "state": "Maharashtra"
+   }
+  }
+ }
+]

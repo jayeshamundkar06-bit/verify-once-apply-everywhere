@@ -1,0 +1,11 @@
+{
+  "id": "SAMPLE-SCH-02",
+  "name": "Sample Skill Training Grant (SAMPLE RULES - replace with a real scheme)",
+  "required_docs": ["aadhaar", "income_certificate", "domicile_certificate"],
+  "rules": [
+    { "id": "age", "label": "Age between 18 and 35", "field": "age", "min": 18, "max": 35 },
+    { "id": "income", "label": "Family income at most Rs 5,00,000 a year", "field": "annual_income", "max": 500000 },
+    { "id": "domicile", "label": "Maharashtra domicile", "field": "state", "equals": "Maharashtra" },
+    { "id": "cert_fresh", "label": "Income certificate issued within last 12 months", "field": "income_cert_age_months", "max": 12 }
+  ]
+}

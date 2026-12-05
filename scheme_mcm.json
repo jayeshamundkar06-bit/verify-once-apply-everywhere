@@ -1,0 +1,26 @@
+{
+  "id": "MCM-2024",
+  "name": "Maharashtra DTE Merit-cum-Means Scholarship (MCM)",
+  "required_docs": ["aadhaar","income_certificate","marksheet","domicile_certificate","minority_certificate"],
+  "source_url": "https://dte.maharashtra.gov.in/merit-cum-means/",
+  "rules": [
+    {
+      "id": "income",
+      "label": "Family income at most Rs 2.50 Lakhs a year",
+      "field": "annual_income",
+      "max": 250000
+    },
+    {
+      "id": "domicile",
+      "label": "Maharashtra domicile",
+      "field": "state",
+      "equals": "Maharashtra"
+    },
+    {
+      "id": "minority",
+      "label": "Belongs to a notified minority community",
+      "field": "minority_community",
+      "equals": "yes"
+    }
+  ]
+}

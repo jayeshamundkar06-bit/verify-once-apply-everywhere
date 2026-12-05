@@ -1,0 +1,1 @@
+{ "name": "b2-gov-checker", "version": "0.1.0", "scripts": { "eval": "node eval.js" } }

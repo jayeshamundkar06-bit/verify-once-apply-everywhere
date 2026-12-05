@@ -1,0 +1,49 @@
+[
+  {
+    "id": "minority-001",
+    "scenario": "recognized",
+    "expected": "ELIGIBLE",
+    "docs": {
+      "aadhaar": {"name": "Rahul Patel", "dob": "2004-04-15"},
+      "income_certificate": {"name": "Rahul Patel", "annual_income": 200000, "issue_date": "2026-06-01"},
+      "marksheet": {"name": "Rahul Patel", "percent": 85},
+      "domicile_certificate": {"name": "Rahul Patel", "state": "Maharashtra"},
+      "minority_certificate": {"community": "Muslim"}
+    }
+  },
+  {
+    "id": "minority-002",
+    "scenario": "unrecognized",
+    "expected": "NEEDS_REVIEW",
+    "docs": {
+      "aadhaar": {"name": "Anita Deshmukh", "dob": "2003-09-10"},
+      "income_certificate": {"name": "Anita Deshmukh", "annual_income": 180000, "issue_date": "2026-05-20"},
+      "marksheet": {"name": "Anita Deshmukh", "percent": 78},
+      "domicile_certificate": {"name": "Anita Deshmukh", "state": "Maharashtra"},
+      "minority_certificate": {"community": "Bengali"}
+    }
+  },
+  {
+    "id": "minority-003",
+    "scenario": "ambiguous",
+    "expected": "NEEDS_REVIEW",
+    "docs": {
+      "aadhaar": {"name": "Kiran Shah", "dob": "2005-02-22"},
+      "income_certificate": {"name": "Kiran Shah", "annual_income": 220000, "issue_date": "2026-07-10"},
+      "marksheet": {"name": "Kiran Shah", "percent": 80},
+      "domicile_certificate": {"name": "Kiran Shah", "state": "Maharashtra"},
+      "minority_certificate": {"community": "Muslim/Christian"}
+    }
+  },
+  {
+    "id": "minority-004",
+    "scenario": "missing",
+    "expected": "INCOMPLETE",
+    "docs": {
+      "aadhaar": {"name": "Sneha Joshi", "dob": "2004-11-05"},
+      "income_certificate": {"name": "Sneha Joshi", "annual_income": 210000, "issue_date": "2026-06-15"},
+      "marksheet": {"name": "Sneha Joshi", "percent": 82},
+      "domicile_certificate": {"name": "Sneha Joshi", "state": "Maharashtra"}
+    }
+  }
+]
